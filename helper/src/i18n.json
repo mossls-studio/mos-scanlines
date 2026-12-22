@@ -1,0 +1,56 @@
+{
+  "category": {
+    "zh": "MOS 风格化",
+    "en": "MOS Stylize"
+  },
+  "name": {
+    "zh": "mos_扫描线",
+    "en": "mos_scanlines"
+  },
+  "description": {
+    "zh": "CRT/监视器扫描线与荧光微偏移风格化：抗锯齿占空比波形、任意角度与时间滚动、RGB 亚像素荧光偏移与光栅调制、亮线荧光光晕溢出、确定性闪烁与多种混合模式。",
+    "en": "CRT and monitor scanline stylization with anti-aliased duty-cycle waveform, arbitrary angle and scrolling, RGB phosphor subpixel shift and aperture grille, bright-line halation bloom, deterministic flicker, tint, and blend modes."
+  },
+  "groups": {
+    "扫描线动态": { "zh": "扫描线动态", "en": "Scanline Motion" },
+    "荧光微偏移与光晕": { "zh": "荧光微偏移与光晕", "en": "Phosphor & Bloom" },
+    "闪烁": { "zh": "闪烁", "en": "Flicker" },
+    "染色与混合": { "zh": "染色与混合", "en": "Tint & Blend" }
+  },
+  "params": {
+    "line_count": { "name": { "zh": "扫描线数量", "en": "Line Count" } },
+    "line_darkness": { "name": { "zh": "暗纹深度 %", "en": "Line Darkness %" } },
+    "sharpness": { "name": { "zh": "锐利度 %", "en": "Sharpness %" } },
+    "duty_cycle": { "name": { "zh": "占空比 %", "en": "Duty Cycle %" } },
+    "angle": { "name": { "zh": "角度", "en": "Angle" } },
+
+    "phase": { "name": { "zh": "相位偏移", "en": "Phase" } },
+    "scroll_speed": { "name": { "zh": "滚动速度 (周/秒)", "en": "Scroll Speed (cycles/s)" } },
+
+    "phosphor_shift": { "name": { "zh": "荧光偏移 px", "en": "Phosphor Shift px" } },
+    "shift_direction": {
+      "name": { "zh": "偏移方向", "en": "Shift Direction" },
+      "options": {
+        "zh": ["沿扫描线 (光栅)", "垂直扫描线"],
+        "en": ["Along Lines (Triad)", "Across Lines"]
+      }
+    },
+    "aperture_grille": { "name": { "zh": "孔栅纹理 %", "en": "Aperture Grille %" } },
+    "bloom_boost": { "name": { "zh": "荧光光晕 %", "en": "Bloom Boost %" } },
+
+    "flicker": { "name": { "zh": "闪烁强度 %", "en": "Flicker %" } },
+    "flicker_speed": { "name": { "zh": "闪烁频率 (Hz)", "en": "Flicker Speed (Hz)" } },
+
+    "tint_color": { "name": { "zh": "荧光染色", "en": "Tint Color" } },
+    "tint_strength": { "name": { "zh": "染色强度 %", "en": "Tint Strength %" } },
+    "blend_mode": {
+      "name": { "zh": "混合模式", "en": "Blend Mode" },
+      "options": {
+        "zh": ["正片叠底 (Multiply)", "叠加 (Overlay)", "柔光 (Soft Light)", "滤色 (Screen)", "正常 (Normal)"],
+        "en": ["Multiply", "Overlay", "Soft Light", "Screen", "Normal"]
+      }
+    },
+    "preserve_alpha": { "name": { "zh": "保留透明通道", "en": "Preserve Alpha" } },
+    "mix": { "name": { "zh": "总体混合 %", "en": "Mix %" } }
+  }
+}
