@@ -75,12 +75,13 @@ pub fn manifest() -> Value {
             {"id": "flicker", "name": "闪烁强度 %", "type": "slider", "default": 0.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "闪烁"},
             {"id": "flicker_speed", "name": "闪烁频率 (Hz)", "type": "slider", "default": 12.0, "min": 0.1, "max": 60.0, "sliderMin": 1.0, "sliderMax": 30.0, "decimals": 1, "group": "闪烁"},
 
-            // Tint & Blend
-            {"id": "tint_color", "name": "荧光染色", "type": "color", "default": [0.75, 0.94, 1.0, 1.0], "group": "染色与混合"},
-            {"id": "tint_strength", "name": "染色强度 %", "type": "slider", "default": 0.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "染色与混合"},
-            {"id": "blend_mode", "name": "混合模式", "type": "popup", "options": ["正片叠底 (Multiply)", "叠加 (Overlay)", "柔光 (Soft Light)", "滤色 (Screen)", "正常 (Normal)"], "default": 0, "group": "染色与混合"},
-            {"id": "preserve_alpha", "name": "保留透明通道", "type": "checkbox", "default": true, "group": "染色与混合"},
-            {"id": "mix", "name": "总体混合 %", "type": "slider", "default": 100.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "染色与混合"}
+            // Tint
+            {"id": "tint_color", "name": "荧光染色", "type": "color", "default": [0.75, 0.94, 1.0, 1.0], "group": "染色"},
+            {"id": "tint_strength", "name": "染色强度 %", "type": "slider", "default": 0.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "染色"},
+            // Output
+            {"id": "blend_mode", "name": "混合模式", "type": "popup", "options": ["正片叠底 (Multiply)", "叠加 (Overlay)", "柔光 (Soft Light)", "滤色 (Screen)", "正常 (Normal)"], "default": 0, "group": "输出"},
+            {"id": "preserve_alpha", "name": "保留透明通道", "type": "checkbox", "default": true, "group": "输出"},
+            {"id": "mix", "name": "总体混合 %", "type": "slider", "default": 100.0, "min": 0.0, "max": 100.0, "decimals": 1, "group": "输出"}
         ]
     })
 }

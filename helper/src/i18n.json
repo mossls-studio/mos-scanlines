@@ -15,7 +15,8 @@
     "扫描线动态": { "zh": "扫描线动态", "en": "Scanline Motion" },
     "荧光微偏移与光晕": { "zh": "荧光微偏移与光晕", "en": "Phosphor & Bloom" },
     "闪烁": { "zh": "闪烁", "en": "Flicker" },
-    "染色与混合": { "zh": "染色与混合", "en": "Tint & Blend" }
+    "染色": { "zh": "染色", "en": "Tint" },
+    "输出": { "zh": "输出", "en": "Output" }
   },
   "params": {
     "line_count": { "name": { "zh": "扫描线数量", "en": "Line Count" } },
